@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fristwart — Kündigungsfristen im Griff</title>
+<meta name="description" content="iOS-App, die ausrechnet, wann eine Kündigung spätestens abgeschickt werden muss. Für Haushalte in der Schweiz.">
+<style>
+  :root{--bg:#faf9f7;--karte:#fff;--rand:#e3e0da;--text:#24231f;--leise:#6b6862;--akzent:#0f6e56}
+  @media(prefers-color-scheme:dark){:root{--bg:#17171a;--karte:#1f1f23;--rand:#34343a;--text:#eceae5;--leise:#a09d97;--akzent:#5dcaa5}}
+  *{box-sizing:border-box}
+  body{margin:0;padding:0;background:var(--bg);color:var(--text);
+       font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .h{max-width:720px;margin:0 auto;padding:3.5rem 1.25rem 4rem}
+  .logo{width:76px;height:76px;border-radius:18px;background:var(--akzent);display:flex;
+        align-items:center;justify-content:center;margin-bottom:1.5rem}
+  .logo svg{width:42px;height:42px}
+  h1{font-size:2.1rem;font-weight:600;margin:0 0 .4rem;letter-spacing:-.02em}
+  .unter{color:var(--leise);font-size:1.05rem;margin:0 0 2.5rem}
+  h2{font-size:1.2rem;font-weight:600;margin:2.6rem 0 .8rem}
+  p{margin:0 0 1rem}
+  ul{padding-left:1.3rem;margin:0 0 1rem}
+  li{margin-bottom:.5rem}
+  .k{background:var(--karte);border:1px solid var(--rand);border-radius:14px;padding:1.2rem 1.4rem;margin:1.5rem 0}
+  a{color:var(--akzent)}
+  nav{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rand);font-size:.92rem;color:var(--leise)}
+  nav a{margin-right:1.2rem}
+  code{background:var(--karte);border:1px solid var(--rand);padding:.1em .4em;border-radius:5px;font-size:.9em}
+</style>
+</head>
+<body>
+<div class="h">
+
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 100 100" fill="none"><path d="M78 26 L22 52 L46 60 Z" fill="#F4F1EA"/><path d="M78 26 L46 60 L52 78 Z" fill="#BFD9CE"/></svg>
+  </div>
+
+  <h1>Fristwart</h1>
+  <p class="unter">Verträge, Abos &amp; Kündigungen — für Haushalte in der Schweiz</p>
+
+  <div class="k">
+    <p style="margin:0"><strong>Rechtzeitig heisst früher, als du denkst.</strong> Die meisten Apps
+    erinnern an den Kündigungstermin. Wer erst dann daran denkt, ist zu spät: In der Schweiz muss die
+    Kündigung beim Empfänger <em>eingehen</em>, nicht abgeschickt sein.</p>
+  </div>
+
+  <p>Fristwart rechnet deshalb rückwärts — vom Vertragsende über den Kündigungstermin und die Frist,
+  abzüglich Postlaufzeit, Wochenenden und der Feiertage deines Kantons. Heraus kommt der Tag, an dem
+  der Brief spätestens in den Briefkasten muss.</p>
+
+  <h2>Was die App macht</h2>
+  <ul>
+    <li>Verträge scannen, als PDF öffnen oder einsprechen — die Felder werden ausgelesen</li>
+    <li>Jeder erkannte Wert zeigt, wie sicher er ist und woher er stammt. Geraten wird nicht.</li>
+    <li>Über 60 Schweizer Vorlagen, von der Krankenkasse bis zur Musikschule</li>
+    <li>Gestaffelte Erinnerungen auf den Absendetag</li>
+    <li>Kündigungsschreiben als PDF, mit den Hinweisen, die dazugehören</li>
+    <li>Mehrere Haushalte, Kostenteilung für Paare, Notfallmappe als PDF</li>
+  </ul>
+
+  <h2>Deine Daten bleiben bei dir</h2>
+  <p>Kein Konto, keine Anmeldung, kein Server. Alles läuft auf deinem Gerät. Sicherungen kannst du
+  mit einem Passwort verschlüsseln. Näheres in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+  <h2>Fragen, Fehler, Wünsche</h2>
+  <p>Schreib an <a href="mailto:frick.a@ip-style.com">frick.a@ip-style.com</a>. Bitte nenne dabei,
+  welche iOS-Version du benutzt und was genau passiert ist — das hilft beim Nachvollziehen.</p>
+
+  <div class="k">
+    <p style="margin:0;font-size:.95rem;color:var(--leise)">Fristwart rechnet mit den in der Schweiz
+    üblichen Fristen. Die Angaben sind Anhaltspunkte und ersetzen keine Rechtsberatung — massgebend
+    ist immer dein eigener Vertrag.</p>
+  </div>
+
+  <nav>
+    <a href="index.html">Start</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="mailto:frick.a@ip-style.com">Kontakt</a>
+  </nav>
+
+</div>
+</body>
+</html>
